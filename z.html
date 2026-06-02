@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GZX Download</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    -webkit-tap-highlight-color:transparent;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:#0a0a0a;
+    color:#fff;
+    font-family:system-ui,-apple-system,sans-serif;
+}
+
+.container{
+    width:100%;
+    max-width:380px;
+    background:#111;
+    border:1px solid #222;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(255,255,255,.03);
+}
+
+.header{
+    padding:24px 20px;
+    text-align:center;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    width:72px;
+    height:72px;
+    margin:auto;
+    border-radius:16px;
+    background:#181818;
+    border:1px solid #333;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    font-weight:700;
+}
+
+.app-name{
+    margin-top:14px;
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+.downloads{
+    padding:18px;
+}
+
+.btn{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:#fff;
+    background:#181818;
+    border:1px solid #2a2a2a;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:12px;
+    font-weight:600;
+    transition:.15s ease;
+}
+
+.btn:last-child{
+    margin-bottom:0;
+}
+
+.btn:active{
+    transform:scale(.98);
+}
+
+.bar{
+    width:4px;
+    height:22px;
+    border-radius:10px;
+    flex-shrink:0;
+}
+
+.mega{
+    background:#ff3b30;
+}
+
+.drive{
+    background:#34c759;
+}
+
+.mediafire{
+    background:#0a84ff;
+}
+
+.footer{
+    padding:16px;
+    text-align:center;
+    border-top:1px solid #222;
+    color:#888;
+    font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="logo">X</div>
+        <div class="app-name">GZX</div>
+    </div>
+
+    <div class="downloads">
+
+        <a href="https://mega.nz/file/jtY2GCjD#n_QqaiJBrVy4ectJLwqCuYeXLY1v1RI0Ej2Nktc4KdM"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+            <span class="bar mega"></span>
+            <span>MEGA DOWNLOAD</span>
+        </a>
+
+        <a href="https://drive.google.com/file/d/1251OLm06rwEtiQm5OCtmX3eDVlj8tNZN/view?usp=drivesdk"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+            <span class="bar drive"></span>
+            <span>GOOGLE DRIVE DOWNLOAD</span>
+        </a>
+
+        <a href="https://www.mediafire.com/file/0wug16dzqjv93vh/ZServices_1.0.apk/file"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+            <span class="bar mediafire"></span>
+            <span>MEDIAFIRE DOWNLOAD</span>
+        </a>
+
+    </div>
+
+    <div class="footer">
+        Developed by GZ Hacrr
+    </div>
+
+</div>
+
+</body>
+</html>
